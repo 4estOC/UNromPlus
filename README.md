@@ -4,8 +4,8 @@
 
 **Your ROMs, Unleashed+**
 
-UNrom+ unleashes your own Nintendo 64 game files to run on advanced hardware. Every game it supports is tested on a
-real Analogue 3D console first.
+UNrom+ unleashes your own game files to run on advanced hardware. All current games are tested on a real Analogue 3D
+console. More games, consoles and platforms are coming.
 
 **[unromplus.com](https://unromplus.com)** · **[UNrom+ on Patreon](https://www.patreon.com/c/unromplus)**
 
@@ -38,5 +38,5 @@ that isn't verified yet isn't patched yet.
 
 This repository and the downloads contain no ROMs, game assets or decompiled code.
 
-The patches are experimental; use them at your own risk. UNrom+ is not made or approved by Nintendo or Analogue; their
-names belong to them.
+The patches are experimental; use them at your own risk. UNrom+ is not made or approved by any console or game
+maker; their names belong to them.
