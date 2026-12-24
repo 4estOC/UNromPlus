@@ -1,8 +1,6 @@
-[![UNrom+](plate.jpg)](https://unromplus.com)
-
 # UNrom+
 
-UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictures and more. Killer Instinct Gold is fully verified on real hardware (Analogue 3D).
+UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictures and more. Tested on real hardware (Analogue 3D): Killer Instinct Gold and Super Mario 64, all four official versions each. Known in the European Super Mario 64: a short flash of noise at some scene changes and about 33 pictures per second (the original has 25).
 
 ## Download
 
@@ -17,11 +15,10 @@ UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictu
 2. **Destination**: choose another folder for the patched copies. They keep the original's name, so saves on a flash cart carry over.
 3. Choose the options and click **Patch**.
 
-The free version opens with a click beside the login window. Members log in with Patreon and get every option. One fully verified
-ROM alone in the list has every option without a login too.
+The free version opens with a click beside the login window. Members log in with Patreon and get every option. While all ROMs
+in the list are fully verified, every option is open for them without a login too.
 
-A3D mode and Expansion Pak mode patch only games fully verified on an Analogue 3D; EMU mode patches every supported game;
-most of those patches were tried in an emulator only.
+A3D mode and Expansion Pak mode patch only games fully verified on an Analogue 3D; EMU mode patches every supported game.
 
 When **Update+** stands at the top, a newer version is out. It is checked by its signature before it replaces the old one.
 
