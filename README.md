@@ -1,6 +1,6 @@
 # UNrom+
 
-UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictures and more. Tested on real hardware (Analogue 3D): Killer Instinct Gold and Super Mario 64, all four official versions each. Known in the European Super Mario 64: a short flash of noise at some scene changes and about 33 pictures per second (the original has 25).
+UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictures and more. Tested on real hardware (Analogue 3D): Killer Instinct Gold and Super Mario 64, all four official versions each, and Legend of Zelda: Ocarina of Time, all but Europe 1.0 and Europe Rev 1. Known in the European Super Mario 64: about 33 pictures per second (the original has 25).
 
 ## Download
 
