@@ -1,0 +1,8 @@
+UNrom+ release list 1
+version 0.01
+file windows amd64 UNromPlus.exe 39925248 78a60d3048e6d6c33b9ea60350abaee324a3471098f9dab423cbc5def01f88dd
+file linux amd64 UNromPlus-linux.tar.gz 72475946 dc9d3c0fb6e835f143579ca8cb4f6dfae90bb5ab947a0dbdea489a739e86e0fc UNromPlus/bin/unromplus-x64
+file linux arm64 UNromPlus-linux.tar.gz 72475946 dc9d3c0fb6e835f143579ca8cb4f6dfae90bb5ab947a0dbdea489a739e86e0fc UNromPlus/bin/unromplus-arm64
+file darwin amd64 UNromPlus-macos.tar.gz 73064952 a7aa841f0b735edd06374ce93b6d7e05d8b10da1f154fa61135e548d0196d7ab UNromPlus/bin/unromplus-x64
+file darwin arm64 UNromPlus-macos.tar.gz 73064952 a7aa841f0b735edd06374ce93b6d7e05d8b10da1f154fa61135e548d0196d7ab UNromPlus/bin/unromplus-arm64
+signature oN3GA2V9cB7egNa9/rSvxtJcIoJlk51WQzny8lAGeQIUEFOSXNZXuEZyAOOvCzZ30AmCaovgf0G11arRl6kyCg==
