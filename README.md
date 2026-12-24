@@ -2,41 +2,31 @@
 
 # UNrom+
 
-**Your ROMs, Unleashed+**
+UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictures and more. Killer Instinct Gold is fully verified on real hardware (Analogue 3D).
 
-UNrom+ unleashes your own game files to run on advanced hardware. All current games are tested on a real Analogue 3D
-console. More games, consoles and platforms are coming.
+## Download
 
-**[unromplus.com](https://unromplus.com)** · **[UNrom+ on Patreon](https://www.patreon.com/c/unromplus)**
+**[Latest version](https://github.com/4estOC/UNromPlus/releases/latest)** · [Supported games](https://github.com/4estOC/UNromPlus/releases/latest/download/Supported.Games.txt)
 
-> There is no download yet. The first version is on its way.
+- **Windows**: run `UNromPlus.exe`. If SmartScreen warns: **More info**, **Run anyway**.
+- **Linux / macOS**: unpack and run `./unromplus`; it opens in your web browser. On macOS first: `xattr -dr com.apple.quarantine .`
 
-## What it can change
+## Use
 
-- **Aspect ratio**: widens the camera view and HUD elements to 3:2, 16:10, 16:9 or 21:9
-- **Frame rate**: up to 40 or 60 frames a second, or no limit at all, with the game still running at its proper speed
-- **Resolution**: 480i output, and twice the lines drawn by the game itself where it can manage it
-- **Draw distance**: shows scenery further away
-- **Black bars**: halves or removes the bars some games put over their cutscenes
+1. **Source**: choose your ROMs, or drag them onto the window.
+2. **Destination**: choose another folder for the patched copies. They keep the original's name, so saves on a flash cart carry over.
+3. Choose the options and click **Patch**.
 
-Not every game has every option. The list of supported games will come with the patcher.
+The free version opens with a click beside the login window. Members log in with Patreon and get every option. One fully verified
+ROM alone in the list has every option without a login too.
 
-## How it works
+A3D mode and Expansion Pak mode patch only games fully verified on an Analogue 3D; EMU mode patches every supported game;
+most of those patches were tried in an emulator only.
 
-1. **Add your games.** You supply your own unmodified game files. No games are included.
-2. **Pick the options**, or let one button set everything at once.
-3. **Press Patch.** You get a patched copy in another folder. Your original is never changed.
+When **Update+** stands at the top, a newer version is out. It is checked by its signature before it replaces the old one.
 
-For Windows, Linux and macOS.
+## What is not in here
 
-## Version numbers
+No ROMs. You need your own unmodified ROM. The program's source isn't part of this repository.
 
-The version number is the number of game files fully verified on a real Analogue 3D: v0.064 would mean 64. A game file
-that isn't verified yet isn't patched yet.
-
-## No game data
-
-This repository and the downloads contain no ROMs, game assets or decompiled code.
-
-The patches are experimental; use them at your own risk. UNrom+ is not made or approved by any console or game
-maker; their names belong to them.
+UNrom+ is an independent project, not affiliated with or endorsed by the makers of the games or consoles.
