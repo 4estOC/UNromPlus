@@ -1,10 +1,10 @@
 # UNrom+
 
-UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictures and more. Tested on real hardware (Analogue 3D): Killer Instinct Gold and Super Mario 64, all four official versions each, and Legend of Zelda: Ocarina of Time, all but Europe 1.0 and Europe Rev 1. Known in the European Super Mario 64: about 33 pictures per second (the original has 25).
+UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictures and more. Tested on real hardware (Analogue 3D): Killer Instinct Gold (all 4 official versions), Super Mario 64 (all 4 official versions), Legend of Zelda: Ocarina of Time (all 13 official versions), Mario Kart 64 (all 4 official versions).
 
 ## Download
 
-**[Latest version](https://github.com/4estOC/UNromPlus/releases)** · [Supported games](https://github.com/4estOC/UNromPlus/releases/latest/download/Supported.Games.txt)
+**[Latest version](https://github.com/4estOC/UNromPlus/releases/latest)** · [Supported games](https://github.com/4estOC/UNromPlus/releases/latest/download/Supported.Games.txt)
 
 - **Windows**: run `UNromPlus.exe`. If SmartScreen warns: **More info**, **Run anyway**.
 - **Linux / macOS**: unpack and run `./unromplus`; it opens in your web browser. On macOS first: `xattr -dr com.apple.quarantine .`
@@ -12,13 +12,20 @@ UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictu
 ## Use
 
 1. **Source**: choose your ROMs, or drag them onto the window.
-2. **Destination**: choose another folder for the patched copies. They keep the original's name, so saves on a flash cart carry over.
-3. Choose the options and click **Patch**.
+2. Click **Patch**.
 
-The free version opens with a click beside the login window. Members log in with Patreon and get every option. While all ROMs
-in the list are fully verified, every option is open for them without a login too.
+That is all: the options stand on the Analogue 3D preset, and each game takes what it has. The patched copies go into a folder "UNrom+" beside your
+ROMs, or where you choose with **Destination**. They keep the original's name, so saves on a flash cart carry over.
 
-A3D mode and Expansion Pak mode patch only games fully verified on an Analogue 3D; EMU mode patches every supported game.
+On the Analogue 3D set once for each game: Overclock **Unleashed+**, Progressive Output **on**, Horizontal Upscaling **on**. Without
+the last two the picture can show stripes. With a widescreen patch, also set Image Fit to **Stretch**.
+
+The free version opens with a click beside the login window. It has the preset or Original for every setting, for every game, and up to 60 fps for
+fully tested games. While all ROMs in the list are fully tested, every option is open except Unleashed frame rate and Unleashed draw distance, which are for Patreon members. Members log in with Patreon and get the patcher's other options for every game. HiRes pictures are
+free for everyone, with or without a login.
+
+A3D mode patches every supported game and marks those not yet tested on an Analogue 3D. MR / OG mode patches only fully tested games. EMU mode patches
+every supported game and shows every option.
 
 When **Update+** stands at the top, a newer version is out. It is checked by its signature before it replaces the old one.
 
