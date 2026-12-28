@@ -4,7 +4,7 @@ UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictu
 
 ## Download
 
-**[Latest version](https://github.com/4estOC/UNromPlus/releases/latest)** · [Supported games](https://github.com/4estOC/UNromPlus/releases/latest/download/Supported.Games.txt)
+**[Latest version](https://github.com/4estOC/UNromPlus/releases)** · [Supported games](https://github.com/4estOC/UNromPlus/releases/latest/download/Supported.Games.txt)
 
 - **Windows**: run `UNromPlus.exe`. If SmartScreen warns: **More info**, **Run anyway**.
 - **Linux / macOS**: unpack and run `./unromplus`; it opens in your web browser. On macOS first: `xattr -dr com.apple.quarantine .`
