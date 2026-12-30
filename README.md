@@ -1,6 +1,6 @@
 # UNrom+
 
-UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictures and more. Tested on real hardware (Analogue 3D): Killer Instinct Gold (all 4 official versions), Super Mario 64 (all 4 official versions), Legend of Zelda: Ocarina of Time (all 13 official versions), Mario Kart 64 (all 4 official versions).
+UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictures and more. Tested on real hardware (Analogue 3D): Killer Instinct Gold (all 4 official versions), Super Mario 64 (all 4 official versions), Legend of Zelda: Ocarina of Time (all 13 official versions), Mario Kart 64 (all 4 official versions), GoldenEye 007 (all 3 official versions), Super Smash Bros. (all 4 official versions).
 
 ## Download
 
@@ -20,7 +20,7 @@ ROMs, or where you choose with **Destination**. They keep the original's name, s
 On the Analogue 3D set once for each game: Overclock **Unleashed+**, Progressive Output **on**, Horizontal Upscaling **on**. Without
 the last two the picture can show stripes. With a widescreen patch, also set Image Fit to **Stretch**.
 
-The free version opens with a click beside the login window. It has the preset or Original for every setting, for every game, and up to 60 fps for
+The free version opens with a click beside the login window. It has the preset or Original for every setting, aspect ratio 4:3 too, for every game, and up to 60 fps for
 fully tested games. While all ROMs in the list are fully tested, every option is open except Unleashed frame rate and Unleashed draw distance, which are for Patreon members. Members log in with Patreon and get the patcher's other options for every game. HiRes pictures are
 free for everyone, with or without a login.
 
