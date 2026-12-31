@@ -1,6 +1,6 @@
 # UNrom+
 
-UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictures and more. Tested on real hardware (Analogue 3D): Killer Instinct Gold (all 4 official versions), Super Mario 64 (all 4 official versions), Legend of Zelda: Ocarina of Time (all 13 official versions), Mario Kart 64 (all 4 official versions), GoldenEye 007 (all 3 official versions), Super Smash Bros. (all 4 official versions).
+UNrom+ patches your own game ROMs: widescreen, higher resolution and HiRes pictures and more. Made for the Analogue 3D. **All nine games are free to patch**: Killer Instinct Gold (all 4 official versions), Super Mario 64 (all 4 official versions), Legend of Zelda: Ocarina of Time (all 13 official versions), Mario Kart 64 (all 4 official versions), GoldenEye 007 (all 3 official versions), Super Smash Bros. (all 4 official versions), Mortal Kombat Trilogy (all 4 official versions), Star Fox 64 (all 5 official versions), Conker's Bad Fur Day (both official versions).
 
 ## Download
 
@@ -20,11 +20,14 @@ ROMs, or where you choose with **Destination**. They keep the original's name, s
 On the Analogue 3D set once for each game: Overclock **Unleashed+**, Progressive Output **on**, Horizontal Upscaling **on**. Without
 the last two the picture can show stripes. With a widescreen patch, also set Image Fit to **Stretch**.
 
-The free version opens with a click beside the login window. It has the preset or Original for every setting, aspect ratio 4:3 too, for every game, and up to 60 fps for
-fully tested games. While all ROMs in the list are fully tested, every option is open except Unleashed frame rate and Unleashed draw distance, which are for Patreon members. Members log in with Patreon and get the patcher's other options for every game. HiRes pictures are
-free for everyone, with or without a login.
+The free version opens with a click beside the login window. It has the preset or Original for every setting and every game, and up to 60 fps for
+the nine games. The aspect ratios Original and 16:9 are free. 4:3, 21:9 and the others are for Patreon members, for every game. While the list has
+only the nine games, every other option is open too, except Unleashed frame rate and Unleashed draw distance, which are for members. Members log
+in with Patreon and get every option for every game. HiRes pictures are free for everyone, with or without a login.
+A menu beside the HiRes box asks for the size of your cart; for now every choice makes the same 64 MB game.
 
-A3D mode patches every supported game and marks those not yet tested on an Analogue 3D. MR / OG mode patches only fully tested games. EMU mode patches
+
+A3D mode patches every supported game and marks the ones beyond the nine. MR / OG mode patches only the nine games. EMU mode patches
 every supported game and shows every option.
 
 When **Update+** stands at the top, a newer version is out. It is checked by its signature before it replaces the old one.
