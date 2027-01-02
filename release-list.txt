@@ -35,4 +35,10 @@ file linux amd64 UNromPlus-linux.tar.gz 68388936 88e333da8f0e833e29313adbbf38905
 file linux arm64 UNromPlus-linux.tar.gz 68388936 88e333da8f0e833e29313adbbf38905a13495294db832ecba1e884d5be3faf31 UNromPlus/bin/unromplus-arm64
 file darwin amd64 UNromPlus-macos.tar.gz 68942472 ab194d834bb2ed08cdea967a357c2db0cee7f1ee9ab891fc71e07beb356df7b4 UNromPlus/bin/unromplus-x64
 file darwin arm64 UNromPlus-macos.tar.gz 68942472 ab194d834bb2ed08cdea967a357c2db0cee7f1ee9ab891fc71e07beb356df7b4 UNromPlus/bin/unromplus-arm64
-signature QJMmdcZL0nkBQw8e/aN9ltSA3jQTMIfuieHNI3EyUtaw1c3db2eXDHn8X73eF71K5+AB7/xLt6PF1pf44US1Aw==
+version 0.16
+file windows amd64 UNromPlus.exe 35146240 dd5fc670550c6aea54dd4276d4347139957bf93b857078df74f34ec29d25bfd0
+file linux amd64 UNromPlus-linux.tar.gz 69289025 116a62868f00e66100d489c6cbde1eea913841a3e132cb3c0c0cf0dfa00ebef5 UNromPlus/bin/unromplus-x64
+file linux arm64 UNromPlus-linux.tar.gz 69289025 116a62868f00e66100d489c6cbde1eea913841a3e132cb3c0c0cf0dfa00ebef5 UNromPlus/bin/unromplus-arm64
+file darwin amd64 UNromPlus-macos.tar.gz 69845026 a4eb89b64ad82511a8db064e64d55a7f1f52b293310f7508638c37345a74deaa UNromPlus/bin/unromplus-x64
+file darwin arm64 UNromPlus-macos.tar.gz 69845026 a4eb89b64ad82511a8db064e64d55a7f1f52b293310f7508638c37345a74deaa UNromPlus/bin/unromplus-arm64
+signature iuLlxYnMDOSLZUKKKNoIMIKZ0EGqaG3hc6QmLQnouY0lPVnxVLDUbguK6fXdV6xjcOhyPLdlqttkhZdiMb3cDA==
